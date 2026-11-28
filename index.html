@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="feedback-container">
+
+        <h1>Student Feedback</h1>
+        <p class="subtitle">Please rate your experience with the faculty</p>
+
+        <form id="feedbackForm">
+
+            <label>Student Name</label>
+            <div class="name-fields">
+                <input type="text" id="firstName" placeholder="First Name" required>
+                <input type="text" id="lastName" placeholder="Last Name" required>
+            </div>
+
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" placeholder="Enter your roll number" required>
+
+            <label for="department">Department</label>
+            <select id="department" required>
+                <option value="" disabled selected>Select Department</option>
+                <option>Information Technology</option>
+                <option>Computer Science</option>
+                <option>Electrical Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Electronics Engineering</option>
+            </select>
+
+            <label>Rate your overall experience</label>
+            <div class="stars" id="starContainer">
+                <span class="star" data-value="1">&#9733;</span>
+                <span class="star" data-value="2">&#9733;</span>
+                <span class="star" data-value="3">&#9733;</span>
+                <span class="star" data-value="4">&#9733;</span>
+                <span class="star" data-value="5">&#9733;</span>
+            </div>
+
+            <p id="ratingText">Click on a star to rate</p>
+
+            <label for="suggestions">Do you have any suggestions?</label>
+            <textarea id="suggestions" rows="4" placeholder="Write your feedback here..."></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <div id="successMessage"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
